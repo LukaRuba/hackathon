@@ -19,8 +19,8 @@ s1c:'დაგეგმილია',s1t:'წიგნები',s1p:'სას�
 tT:'გაიცანი გუნდი',tP:'ჩვენ ვართ Kopa Kopa, ხუთი ადამიანი, რომლებიც ამას ერთად ვქმნით.',
 jT:'გაიგე პირველმა',jP:'დატოვე შენი ელფოსტა და გამოგიგზავნით სიახლეებს და პრევიუებს.',ph:'შენი ელფოსტა',send:'შემატყობინეთ',ok:'მადლობა! მალე დაგიკავშირდებით.',bad:'გთხოვთ, შეიყვანოთ სწორი ელფოსტა.',err:'რაღაც შეფერხდა, სცადე თავიდან.'}};
 
-export const NAMES: Record<Lang, string[]> = {en:['Luka','Mari','Maria','Nika','Davit'],ka:['ლუკა','მარი','მარია','ნიკა','დავით']};
+export const NAMES: Record<Lang, string[]> = {en:['Luka Rubanovi','Nikoloz Kopaleishvili','Davit Kopaleishvili','Mariam Malania','Maria Xalichashvili'],ka:['ლუკა რუბანოვი','ნიკოლოზ კოპალეიშვილი','დავით კოპალეიშვილი','მარიამ მალანია','მარია ხალიჩაშვილი']};
 
-export const ROLES: Record<Lang, string[]> = {en:['Front-end web developer','Marketing','Marketing','Helps the whole team','Helps the whole team'],ka:['ფრონტენდ ვებ დეველოპერი','მარკეტინგი','მარკეტინგი','ეხმარება მთელ გუნდს','ეხმარება მთელ გუნდს']};
+export const ROLES: Record<Lang, string[]> = {en:['Programming, web builder, front-end + AI','Design','Creative ideas and strategies','Marketing','Management, working on the idea'],ka:['პროგრამირება, ვებ დეველოპერი, ფრონტენდი + AI','დიზაინი','შემოქმედებითი იდეები და სტრატეგიები','მარკეტინგი','მენეჯმენტი, იდეაზე მუშაობა']};
 
 export const SHADES = ['#66BB69', '#4CAF50', '#43A046', '#388E3B', '#237D31', '#1B5E1F'];
